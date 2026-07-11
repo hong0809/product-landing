@@ -1,0 +1,84 @@
+:root {
+  --cream: #fbf6ec;
+  --cream-2: #f2ead9;
+  --forest: #2f4a34;
+  --forest-light: #3e5f45;
+  --sage: #8fb56a;
+  --sage-light: #e4edd9;
+  --tan: #c99a56;
+  --tan-dark: #a97c3c;
+  --brown: #4a3728;
+  --brown-soft: #7a6a5c;
+  --white: #ffffff;
+  --border: #e4dcc8;
+  --shadow: 0 12px 30px -12px rgba(47, 74, 52, 0.25);
+  --shadow-sm: 0 4px 12px -4px rgba(47, 74, 52, 0.18);
+
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Work Sans', system-ui, -apple-system, sans-serif;
+
+  color-scheme: light;
+  color: var(--brown);
+  background: var(--cream);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--brown);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--forest);
+  line-height: 1.15;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+  font-weight: 600;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 500;
+}
+
+h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+  color: var(--brown-soft);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
